@@ -1,3 +1,6 @@
+# Resolve paths relative to this makefile (set explicitly for product-config context)
+LOCAL_PATH := vendor/lindroid
+
 # LXC Tools
 PRODUCT_PACKAGES += \
     lxc_attach \
